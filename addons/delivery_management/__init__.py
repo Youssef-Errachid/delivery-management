@@ -1,1 +1,1 @@
-# Python package entry point (models will be imported here)
+from . import models
