@@ -5,7 +5,7 @@
     "author": "Youssef Errachid",
     "category": "Inventory/Delivery",
     "depends": ["base"],
-    "data": [],
+    "data": ["security/ir.model.access.csv", "views/shipment_views.xml"],
     "application": True,
     "license": "LGPL-3",
 }
